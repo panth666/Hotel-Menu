@@ -167,11 +167,7 @@ margin-top:15px;
 <p style="margin-top:15px;">Scan with phone camera</p>
 </div>
 
-<div class='footer'>
-+977-9840095273 • © 2070(B.S.) Lumbini Khaja Ghar
-</div>
 
-</div>
 
 <!-- Replace only this QR script section -->
 
