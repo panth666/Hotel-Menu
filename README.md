@@ -167,6 +167,18 @@ margin-top:15px;
 <p style="margin-top:15px;">Scan with phone camera</p>
 </div>
 
+<div id="qrcode"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+<script>
+new QRCode(document.getElementById("qrcode"), {
+    text: "https://panth666.github.io/lumbini-menu/",
+    width: 180,
+    height: 180
+});
+</script>
+
 
 
 <!-- Replace only this QR script section -->
